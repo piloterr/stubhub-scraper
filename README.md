@@ -165,10 +165,10 @@ Example response from the API reference, abridged — real values depend on the 
 |---|---|---|
 | `id` | string |  |
 | `url` | string |  |
-| `date` | object |  |
+| `date` | null |  |
 | `name` | string |  |
-| `time` | object |  |
-| `year` | object |  |
+| `time` | null |  |
+| `year` | null |  |
 | `image` | string |  |
 | `price` | integer |  |
 | `country` | string |  |
@@ -176,12 +176,12 @@ Example response from the API reference, abridged — real values depend on the 
 | `start_at` | string |  |
 | `venue_city` | string |  |
 | `venue_name` | string |  |
-| `day_of_week` | object |  |
+| `day_of_week` | null |  |
 | `description` | string |  |
-| `country_code` | object |  |
+| `country_code` | null |  |
 | `price_display` | string |  |
 | `venue_location` | string |  |
-| `is_parking_event` | object |  |
+| `is_parking_event` | null |  |
 | `has_active_listings` | boolean |  |
 
 ## StubHub Search API
@@ -326,23 +326,23 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].name` | string |  |
 | `results[].time` | string |  |
 | `results[].year` | string |  |
-| `results[].price` | object |  |
+| `results[].price` | null |  |
 | `results[].country` | string |  |
-| `results[].currency` | object |  |
-| `results[].start_at` | object |  |
+| `results[].currency` | null |  |
+| `results[].start_at` | null |  |
 | `results[].venue_city` | string |  |
 | `results[].venue_name` | string |  |
 | `results[].day_of_week` | string |  |
 | `results[].country_code` | string |  |
-| `results[].price_display` | object |  |
+| `results[].price_display` | null |  |
 | `results[].venue_location` | string |  |
 | `results[].is_parking_event` | boolean |  |
 | `results[].has_active_listings` | boolean |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
+| `pagination.total_pages` | null |  |
 | `pagination.total_results` | integer |  |
 
 ## Code examples in other languages
