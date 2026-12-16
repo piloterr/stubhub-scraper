@@ -15,8 +15,8 @@ Use it for price tracking, review and reputation monitoring, local market resear
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [StubHub Event API](#stubhub-event-api) | `/v2/stubhub/event` | 2 | Read one StubHub event from its URL or numeric id, including the lowest printed ticket price. |
-| [StubHub Search API](#stubhub-search-api) | `/v2/stubhub/search` | 1 | Search StubHub events by keyword or by a StubHub search URL. The response is the first embedded page. |
+| [StubHub Event API](#stubhub-event-api) | `/v2/stubhub/event` | 200 | Read one StubHub event from its URL or numeric id, including the lowest printed ticket price. |
+| [StubHub Search API](#stubhub-search-api) | `/v2/stubhub/search` | 100 | Search StubHub events by keyword or by a StubHub search URL. The response is the first embedded page. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one StubHub event from its URL or numeric id, including the lowest printed ticket price.
 
-`GET | POST https://api.piloterr.com/v2/stubhub/event` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/stubhub/event` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -188,7 +188,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search StubHub events by keyword or by a StubHub search URL. The response is the first embedded page.
 
-`GET | POST https://api.piloterr.com/v2/stubhub/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/stubhub/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -387,7 +387,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/stubhub/event` **2**, `/v2/stubhub/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/stubhub/event` **200**, `/v2/stubhub/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the StubHub API return?
 
